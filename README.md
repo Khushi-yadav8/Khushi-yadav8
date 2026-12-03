@@ -10,15 +10,15 @@
 
 ## Technical Skills
 
-| Category | Technologies |
+| Category   | Technologies                                          |
 
-|------------|-----------------------------------------------------|
+|------------|-------------------------------------------------------|
 
-| Languages | Python (Beginner), Bash / Shell Scripting |
+| Languages  | Python (Beginner), Bash / Shell Scripting             |
 
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Tools      | Git, GitHub, VS Code, Linux Terminal, Postman         |
 
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Concepts   | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
 
